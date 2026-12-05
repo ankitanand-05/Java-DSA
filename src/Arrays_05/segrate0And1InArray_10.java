@@ -18,6 +18,7 @@ public class segrate0And1InArray_10 {
         }
         for(int e: arr) System.out.print(e + " ");
 
+        //********************************************************
 
 // logic 2: take the sum of array,jitna sum hoga utna hi 1 or baaki ka 0 hoga.
 
@@ -37,7 +38,28 @@ public class segrate0And1InArray_10 {
 //            System.out.print(arr[i] +" ");
 //        }
 
-        // logic 3:  using swaping if arr[i]>arr[j] swap
+  // ********************************************************
+        // logic 3:  using swaping if arr[i]>arr[j] swap  --> 2 pointer technique
+
+
+  //      int numberOf0 = 0;
+        // int numberOf1= 0;
+        // for(int e: arr){
+        //   if(arr[i] == 0) numberOf0++;
+        //   else numberOf1++;
+        // }
+//        int i =0, j = n-1;
+//        while(i<j){
+//            if(arr[i] == 0) i++;
+//            else if (arr[j] == 1) j--;
+//            else {
+//                // if (arr[i] == 1 && arr[j] == 1)
+//                arr[i] = 0;
+//                arr[j] = 1;
+//                i++;j--;
+//            }
+//        }
+//
 
     }
 }
